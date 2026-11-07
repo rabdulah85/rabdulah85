@@ -26,11 +26,11 @@ I'm a doctoral student at **Nagoya University** (GSID), Japan, and a Research As
 ### 📝 Latest from regio28.com
 
 <!-- BLOG-POST-LIST:START -->
+- [Interactive Atlas: Food Security Across Indonesia’s 514 Districts, 2024–2026](https://regio28.com/2026/11/07/interactive-atlas-food-security-indonesia-514-districts/)
 - [Tiga Hari di Tepi Danau Biwa: Pertanyaan dari Sebuah Kota Kecil Jepang](https://regio28.com/2026/08/27/seeps-camp-2026-takashima/)
 - [Three Days by Lake Biwa: What a Small Japanese Town Asked of Me](https://regio28.com/2026/08/27/seeps-camp-2026-takashima-en/)
 - [Too Crowded to Grow? Menakar Koperasi Desa dari Cahaya Malam](https://regio28.com/2026/07/29/too-crowded-to-grow-koperasi-desa/)
 - [Kopdes Merah Putih: Bahaya Satu Resep untuk 80.000 Desa yang Tidak Sama](https://regio28.com/2026/07/29/kopdes-merah-putih-satu-resep-80000-desa/)
-- [Dana Desa dari Luar Angkasa: Kebijakannya Berhasil, Tapi Geografi Belum Kalah](https://regio28.com/2026/07/29/dana-desa-dari-luar-angkasa/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
