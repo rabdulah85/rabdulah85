@@ -1,6 +1,6 @@
 ### Hi, I'm Rusli 👋
 
-I'm a doctoral student at **Nagoya University** (GSID), Japan, and a Research Associate at **INDEF Indonesia**. My current work sits at the intersection of econometrics, remote sensing, and regional development in Indonesia — with a focus on **economic development**, **rural developmant**, **food security**, and **environmental** policy in the Indonesian context.
+I'm a doctoral student at **Nagoya University** (GSID), Japan, and a Researcher at **INDEF Indonesia**. My current work sits at the intersection of econometrics, remote sensing, and regional development in Indonesia — with a focus on **economic development**, **rural developmant**, **food security**, and **environmental** policy in the Indonesian context.
 
 ---
 
